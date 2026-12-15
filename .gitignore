@@ -1,0 +1,13 @@
+# IAR Embedded Workbench build output
+Debug/
+Release/
+
+# Compiler and linker output
+*.o
+*.obj
+*.d
+*.elf
+*.out
+*.map
+*.exe
+*.pdb
